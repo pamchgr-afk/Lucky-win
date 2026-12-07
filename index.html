@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucky Win</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101629;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #673de6;
+  padding: 25px;
+  font-size: 28px;
+  font-weight: bold;
+}
+.card {
+  background: #202c45;
+  margin: 25px 15px;
+  padding: 25px;
+  border-radius: 15px;
+}
+button {
+  background: #00c78b;
+  color: #071b20;
+  border: 0;
+  padding: 14px 30px;
+  border-radius: 9px;
+  font-size: 18px;
+}
+#number {
+  font-size: 48px;
+  margin: 20px;
+}
+</style>
+</head>
+<body>
+<header>🍀 LUCKY WIN</header>
+<div class="card">
+<h2>Welcome to Lucky Win</h2>
+<p>आपका मनोरंजन गेम</p>
+<h3>आपके पॉइंट्स</h3>
+<div id="points">100</div>
+</div>
+<div class="card">
+<h2>Lucky Number Game</h2>
+<p>बटन दबाकर अपना नंबर देखिए</p>
+<div id="number">?</div>
+<button onclick="play()">Play Now</button>
+<p id="result"></p>
+</div>
+<script>
+let points = 100;
+function play() {
+  let n = Math.floor(Math.random() * 10) + 1;
+  document.getElementById("number").innerText = n;
+  document.getElementById("result").innerText =
+    "आपका नंबर है " + n + "!";
+  points += 5;
+  document.getElementById("points").innerText = points;
+}
+</script>
+</body>
+</html>
